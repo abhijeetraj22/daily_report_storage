@@ -1,0 +1,144 @@
+{
+  "date": "30-11-2026",
+  "day": "MONDAY",
+  "title": "DESCRIPTION",
+  "source": "*EXAMINATION WORKS:*\n\n* Updated & printed the Admit card for Grade-X (ID: 6156 & 2063) for the Pre-Board-I Exams.\n* Given the Grade X Marksheet certificate to the student. (ID- 1791)\n* Distributed the admit cards of attendance defaulters to their parents.\n* Exported student data (ID-6155) to Dropbox for the UDISE portal.\n* Verified the students' submitted documents against the register maintained by the front office.\n* Updated the students’ data (EP and FP) for  Grade 1-C (17 student's) , Grade 1-D (36 student's), Grade 2-A,B,C,D,E (172) student's)   in the UDISE+ portal.\n\n*OTHER WORK:*\n\n* Prepared the Biometric attendance record of Teaching, Non-Teaching, Admin, Transport, Guard and 4th grade employee given by Principal Sir.\n* Collected homework feedback from the first-floor classes.\n* Bus Duty & Scanning Duty (R-64) | 02:30pm to 04:45pm\n* Collected notebooks from the following classes:\n* 6 DELTA [SANSKRIT]\n* 6 SIGMA [SANSKRIT]\n* 7 DELTA [SST] \n* 7 IOTA [MATHS]\n* 7 OMEGA [MATHS]\n* 7 SIGMA [ICT]\n* 7 ZETA [HINDI]",
+  "rows": [
+    {
+      "type": "section",
+      "cells": [
+        "",
+        "EXAMINATION WORKS:",
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "data",
+      "cells": [
+        "1",
+        "Updated & printed the Admit card for Grade-X (ID: 6156 & 2063) for the Pre-Board-I Exams.",
+        "",
+        ""
+      ],
+      "bullets": [],
+      "icon": "mdi:printer"
+    },
+    {
+      "type": "data",
+      "cells": [
+        "2",
+        "Given the Grade X Marksheet certificate to the student. (ID- 1791)",
+        "",
+        ""
+      ],
+      "bullets": [],
+      "icon": "mdi:file-chart"
+    },
+    {
+      "type": "data",
+      "cells": [
+        "3",
+        "Distributed the admit cards of attendance defaulters to their parents.",
+        "",
+        ""
+      ],
+      "bullets": [],
+      "icon": "mdi:account-multiple"
+    },
+    {
+      "type": "data",
+      "cells": [
+        "4",
+        "Exported student data (ID-6155) to Dropbox for the UDISE portal.",
+        "",
+        ""
+      ],
+      "bullets": [],
+      "icon": "mdi:account-school"
+    },
+    {
+      "type": "data",
+      "cells": [
+        "5",
+        "Verified the students' submitted documents against the register maintained by the front office.",
+        "",
+        ""
+      ],
+      "bullets": [],
+      "icon": "mdi:account-school"
+    },
+    {
+      "type": "data",
+      "cells": [
+        "6",
+        "Updated the students’ data (EP and FP) for  Grade 1-C (17 student's) , Grade 1-D (36 student's), Grade 2-A,B,C,D,E (172) student's)   in the UDISE+ portal.",
+        "",
+        ""
+      ],
+      "bullets": [],
+      "icon": "mdi:account-school"
+    },
+    {
+      "type": "section",
+      "cells": [
+        "",
+        "OTHER WORK:",
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "data",
+      "cells": [
+        "1",
+        "Prepared the Biometric attendance record of Teaching, Non-Teaching, Admin, Transport, Guard and 4th grade employee given by Principal Sir.",
+        "",
+        ""
+      ],
+      "bullets": [],
+      "icon": "mdi:fingerprint"
+    },
+    {
+      "type": "data",
+      "cells": [
+        "2",
+        "Collected homework feedback from the first-floor classes.",
+        "",
+        ""
+      ],
+      "bullets": [],
+      "icon": "mdi:message-text"
+    },
+    {
+      "type": "data",
+      "cells": [
+        "3",
+        "Bus Duty & Scanning Duty (R-64)",
+        "",
+        "02:30pm to 04:45pm"
+      ],
+      "bullets": [],
+      "icon": "mdi:bus"
+    },
+    {
+      "type": "data",
+      "cells": [
+        "4",
+        "Collected notebooks from the following classes:",
+        "",
+        ""
+      ],
+      "bullets": [
+        "6 DELTA [SANSKRIT]",
+        "6 SIGMA [SANSKRIT]",
+        "7 DELTA [SST]",
+        "7 IOTA [MATHS]",
+        "7 OMEGA [MATHS]",
+        "7 SIGMA [ICT]",
+        "7 ZETA [HINDI]"
+      ],
+      "icon": "mdi:notebook-check-outline"
+    }
+  ]
+}
