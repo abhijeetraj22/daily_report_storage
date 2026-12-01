@@ -1,0 +1,158 @@
+{
+  "date": "01-12-2026",
+  "day": "TUESDAY",
+  "title": "DESCRIPTION",
+  "source": "*EXAMINATION WORKS:*\n\n* Printed the Admit card for Grade-X (ID-2050) for the Pre-Board-I Exams.\n* Distributed  & collected the Q/A for the Pre-Board Exam \n* Verified a Transfer certificate.\n* Correction & printed the Transfer certificate (ID-4688)\n* Distributed the admit cards of attendance defaulters.\n* Stapled the SSC (Set-B) question papers for Pre-Board-I Exams.\n* Bundling the Day-2 Q/A for Pre-Board I Exams with the help of Rajneesh Sir.\n* Updated the students’ data (EP and FP) for  Grade 3-A,B,C,D,E (155 student's) & Grade 4-A,B,C,D,E (132 student's)  in the UDISE+ portal.\n\n*OTHER WORK:*\n\n* Prepared the Biometric attendance record of Teaching, Non-Teaching, Admin, Transport, Guard and 4th grade employee given by Principal Sir.\n* Collected homework feedback from the first-floor classes.\n* Printed the SUPERVISOR TEACHER ARRIVAL Sheet.\n* Bus Scanning Duty (R-82)",
+  "rows": [
+    {
+      "type": "section",
+      "cells": [
+        "",
+        "EXAMINATION WORKS:",
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "data",
+      "cells": [
+        "1",
+        "Printed the Admit card for Grade-X (ID-2050) for the Pre-Board-I Exams.",
+        "",
+        ""
+      ],
+      "bullets": [],
+      "icon": "mdi:printer"
+    },
+    {
+      "type": "data",
+      "cells": [
+        "2",
+        "Distributed  & collected the Q/A for the Pre-Board Exam",
+        "",
+        ""
+      ],
+      "bullets": [],
+      "icon": "mdi:account-multiple"
+    },
+    {
+      "type": "data",
+      "cells": [
+        "3",
+        "Verified a Transfer certificate.",
+        "",
+        ""
+      ],
+      "bullets": [],
+      "icon": "mdi:certificate-outline"
+    },
+    {
+      "type": "data",
+      "cells": [
+        "4",
+        "Correction & printed the Transfer certificate (ID-4688)",
+        "",
+        ""
+      ],
+      "bullets": [],
+      "icon": "mdi:file-document-edit"
+    },
+    {
+      "type": "data",
+      "cells": [
+        "5",
+        "Distributed the admit cards of attendance defaulters.",
+        "",
+        ""
+      ],
+      "bullets": [],
+      "icon": "mdi:account-multiple"
+    },
+    {
+      "type": "data",
+      "cells": [
+        "6",
+        "Stapled the SSC (Set-B) question papers for Pre-Board-I Exams.",
+        "",
+        ""
+      ],
+      "bullets": [],
+      "icon": "mdi:paperclip"
+    },
+    {
+      "type": "data",
+      "cells": [
+        "7",
+        "Bundling the Day-2 Q/A for Pre-Board I Exams with the help of Rajneesh Sir.",
+        "",
+        ""
+      ],
+      "bullets": [],
+      "icon": "mdi:file-document-edit"
+    },
+    {
+      "type": "data",
+      "cells": [
+        "8",
+        "Updated the students’ data (EP and FP) for  Grade 3-A,B,C,D,E (155 student's) & Grade 4-A,B,C,D,E (132 student's)  in the UDISE+ portal.",
+        "",
+        ""
+      ],
+      "bullets": [],
+      "icon": "mdi:account-school"
+    },
+    {
+      "type": "section",
+      "cells": [
+        "",
+        "OTHER WORK:",
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "data",
+      "cells": [
+        "1",
+        "Prepared the Biometric attendance record of Teaching, Non-Teaching, Admin, Transport, Guard and 4th grade employee given by Principal Sir.",
+        "",
+        ""
+      ],
+      "bullets": [],
+      "icon": "mdi:fingerprint"
+    },
+    {
+      "type": "data",
+      "cells": [
+        "2",
+        "Collected homework feedback from the first-floor classes.",
+        "",
+        ""
+      ],
+      "bullets": [],
+      "icon": "mdi:message-text"
+    },
+    {
+      "type": "data",
+      "cells": [
+        "3",
+        "Printed the SUPERVISOR TEACHER ARRIVAL Sheet.",
+        "",
+        ""
+      ],
+      "bullets": [],
+      "icon": "mdi:account-tie"
+    },
+    {
+      "type": "data",
+      "cells": [
+        "4",
+        "Bus Scanning Duty (R-82)",
+        "",
+        ""
+      ],
+      "bullets": [],
+      "icon": "mdi:qrcode-scan"
+    }
+  ]
+}
