@@ -1,0 +1,123 @@
+{
+  "date": "02-12-2026",
+  "day": "WEDNESDAY",
+  "title": "DESCRIPTION",
+  "source": "*EXAMINATION WORKS:*\n\n* Formatted the SCIENCE & IT question paper SET-B for Grade X for the Pre-Board-II Exams.\n* Printed the SCIENCE (Set-B) question papers for Pre-Board-I Exams.\n* Distributed the admit cards of attendance defaulters.\n* Stapled the SCIENCE (Set-B) question papers for Pre-Board-I Exams.\n\n*OTHER WORK:*\n\n* Prepared the Biometric attendance record of Teaching, Non-Teaching, Admin, Transport, Guard and 4th grade employee given by Principal Sir.\n* Collected homework feedback from the first-floor classes.\n* Collected notebooks from the following classes:\n* 1 DELTA [MATHS]\n* 1 IOTA [EVS]\n* 1 SIGMA [HINDI]\n* 1 OMEGA [EVS]\n* 2 DELTA [HINDI]\n* 2 IOTA [HINDI]\n* 2 OMICRON [ELA]\n* 2 SIGMA [MATHS]\n* Bus Duty & Scanning Duty (R-41) | 02:30pm to 04:30pm",
+  "rows": [
+    {
+      "type": "section",
+      "cells": [
+        "",
+        "EXAMINATION WORKS:",
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "data",
+      "cells": [
+        "1",
+        "Formatted the SCIENCE & IT question paper SET-B for Grade X for the Pre-Board-II Exams.",
+        "",
+        ""
+      ],
+      "bullets": [],
+      "icon": "mdi:file-document-edit"
+    },
+    {
+      "type": "data",
+      "cells": [
+        "2",
+        "Printed the SCIENCE (Set-B) question papers for Pre-Board-I Exams.",
+        "",
+        ""
+      ],
+      "bullets": [],
+      "icon": "mdi:printer"
+    },
+    {
+      "type": "data",
+      "cells": [
+        "3",
+        "Distributed the admit cards of attendance defaulters.",
+        "",
+        ""
+      ],
+      "bullets": [],
+      "icon": "mdi:account-multiple"
+    },
+    {
+      "type": "data",
+      "cells": [
+        "4",
+        "Stapled the SCIENCE (Set-B) question papers for Pre-Board-I Exams.",
+        "",
+        ""
+      ],
+      "bullets": [],
+      "icon": "mdi:paperclip"
+    },
+    {
+      "type": "section",
+      "cells": [
+        "",
+        "OTHER WORK:",
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "data",
+      "cells": [
+        "1",
+        "Prepared the Biometric attendance record of Teaching, Non-Teaching, Admin, Transport, Guard and 4th grade employee given by Principal Sir.",
+        "",
+        ""
+      ],
+      "bullets": [],
+      "icon": "mdi:fingerprint"
+    },
+    {
+      "type": "data",
+      "cells": [
+        "2",
+        "Collected homework feedback from the first-floor classes.",
+        "",
+        ""
+      ],
+      "bullets": [],
+      "icon": "mdi:message-text"
+    },
+    {
+      "type": "data",
+      "cells": [
+        "3",
+        "Collected notebooks from the following classes:",
+        "",
+        ""
+      ],
+      "bullets": [
+        "1 DELTA [MATHS]",
+        "1 IOTA [EVS]",
+        "1 SIGMA [HINDI]",
+        "1 OMEGA [EVS]",
+        "2 DELTA [HINDI]",
+        "2 IOTA [HINDI]",
+        "2 OMICRON [ELA]",
+        "2 SIGMA [MATHS]"
+      ],
+      "icon": "mdi:notebook-check-outline"
+    },
+    {
+      "type": "data",
+      "cells": [
+        "4",
+        "Bus Duty & Scanning Duty (R-41)",
+        "",
+        "02:30pm to 04:30pm"
+      ],
+      "bullets": [],
+      "icon": "mdi:bus-clock"
+    }
+  ]
+}
