@@ -1,0 +1,136 @@
+{
+  "date": "04-12-2026",
+  "day": "FRIDAY",
+  "title": "DESCRIPTION",
+  "source": "*EXAMINATION WORKS:*\n\n* Verified the received documents of 11 students against the register file.\n* Formatted the MATHS question paper for Grade X for the Pre-Board-II Exams.\n* Final correction the IT SET-B question paper for Grade X for the Pre-Board Exam, with Rajneesh sir.\n* Printed the IT (Set-B) question papers for Pre-Board-I Exams.\n* Conducted the Aryabhata Ganit Challenge 2026 with the Team.\n* Bundling the Day-3 Q/A for Pre-Board I Exams with the help of Vivek Sir.\n\n\n*OTHER WORK:*\n\n* Dispersal Duty.\n* Bus Scanning (R-41)\n* Prepared the Biometric attendance record of Teaching, Non-Teaching, Admin, Transport, Guard and 4th grade employee given by Principal Sir.\n* Collected homework feedback from the first-floor classes.",
+  "rows": [
+    {
+      "type": "section",
+      "cells": [
+        "",
+        "EXAMINATION WORKS:",
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "data",
+      "cells": [
+        "1",
+        "Verified the received documents of 11 students against the register file.",
+        "",
+        ""
+      ],
+      "bullets": [],
+      "icon": "mdi:account-school"
+    },
+    {
+      "type": "data",
+      "cells": [
+        "2",
+        "Formatted the MATHS question paper for Grade X for the Pre-Board-II Exams.",
+        "",
+        ""
+      ],
+      "bullets": [],
+      "icon": "mdi:file-document-edit"
+    },
+    {
+      "type": "data",
+      "cells": [
+        "3",
+        "Final correction the IT SET-B question paper for Grade X for the Pre-Board Exam, with Rajneesh sir.",
+        "",
+        ""
+      ],
+      "bullets": [],
+      "icon": "mdi:file-document-edit"
+    },
+    {
+      "type": "data",
+      "cells": [
+        "4",
+        "Printed the IT (Set-B) question papers for Pre-Board-I Exams.",
+        "",
+        ""
+      ],
+      "bullets": [],
+      "icon": "mdi:printer"
+    },
+    {
+      "type": "data",
+      "cells": [
+        "5",
+        "Conducted the Aryabhata Ganit Challenge 2026 with the Team.",
+        "",
+        ""
+      ],
+      "bullets": [],
+      "icon": "mdi:clipboard-text"
+    },
+    {
+      "type": "data",
+      "cells": [
+        "6",
+        "Bundling the Day-3 Q/A for Pre-Board I Exams with the help of Vivek Sir.",
+        "",
+        ""
+      ],
+      "bullets": [],
+      "icon": "mdi:file-document-edit"
+    },
+    {
+      "type": "section",
+      "cells": [
+        "",
+        "OTHER WORK:",
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "data",
+      "cells": [
+        "1",
+        "Dispersal Duty.",
+        "",
+        ""
+      ],
+      "bullets": [],
+      "icon": "mdi:account-multiple-check"
+    },
+    {
+      "type": "data",
+      "cells": [
+        "2",
+        "Bus Scanning (R-41)",
+        "",
+        ""
+      ],
+      "bullets": [],
+      "icon": "mdi:bus"
+    },
+    {
+      "type": "data",
+      "cells": [
+        "3",
+        "Prepared the Biometric attendance record of Teaching, Non-Teaching, Admin, Transport, Guard and 4th grade employee given by Principal Sir.",
+        "",
+        ""
+      ],
+      "bullets": [],
+      "icon": "mdi:fingerprint"
+    },
+    {
+      "type": "data",
+      "cells": [
+        "4",
+        "Collected homework feedback from the first-floor classes.",
+        "",
+        ""
+      ],
+      "bullets": [],
+      "icon": "mdi:message-text"
+    }
+  ]
+}
