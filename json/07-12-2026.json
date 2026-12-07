@@ -1,0 +1,154 @@
+{
+  "date": "07-12-2026",
+  "day": "MONDAY",
+  "title": "DESCRIPTION",
+  "source": "*EXAMINATION WORKS:*\n\n* Distributed the Q/A & Extra paper for the Pre-Board Exams.\n* Stapled the IT (Set-B) Grade-X question papers for Pre-Board-I Exams.\n* Collected the Answer copy for the Pre-Board Exams.\n* Collected CoE Training payments from 29 teachers.\n* Updated the existing reports for paid and unpaid teachers.\n* Final correction the HINDI & SANSKRIT SET-B question paper for Grade X for the Pre-Board Exams with Rajneesh sir.\n\n*OTHER WORK:*\n\n* Prepared the Biometric attendance record of Teaching, Non-Teaching, Admin, Transport, Guard and 4th grade employee given by Principal Sir.\n* Dispersal Duty \n* Bus & Scanning Duty (R-53) | 02:30pm to 04:30pm\n* Collected homework feedback from the first-floor classes.\n* Collected notebooks from the following classes:\n* 5 ZETA [ICT]\n* 6 DELTA [SST]\n* 6 IOTA [SST]\n* 6 OMEGA [SST]\n* 6 SIGMA [SCIENCE]\n* 6 ZETA [SCIENCE]",
+  "rows": [
+    {
+      "type": "section",
+      "cells": [
+        "",
+        "EXAMINATION WORKS:",
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "data",
+      "cells": [
+        "1",
+        "Distributed the Q/A & Extra paper for the Pre-Board Exams.",
+        "",
+        ""
+      ],
+      "bullets": [],
+      "icon": "mdi:account-multiple"
+    },
+    {
+      "type": "data",
+      "cells": [
+        "2",
+        "Stapled the IT (Set-B) Grade-X question papers for Pre-Board-I Exams.",
+        "",
+        ""
+      ],
+      "bullets": [],
+      "icon": "mdi:paperclip"
+    },
+    {
+      "type": "data",
+      "cells": [
+        "3",
+        "Collected the Answer copy for the Pre-Board Exams.",
+        "",
+        ""
+      ],
+      "bullets": [],
+      "icon": "mdi:file-document-arrow-down-outline"
+    },
+    {
+      "type": "data",
+      "cells": [
+        "4",
+        "Collected CoE Training payments from 29 teachers.",
+        "",
+        ""
+      ],
+      "bullets": [],
+      "icon": "mdi:archive-arrow-down"
+    },
+    {
+      "type": "data",
+      "cells": [
+        "5",
+        "Updated the existing reports for paid and unpaid teachers.",
+        "",
+        ""
+      ],
+      "bullets": [],
+      "icon": "mdi:account-tie"
+    },
+    {
+      "type": "data",
+      "cells": [
+        "6",
+        "Final correction the HINDI & SANSKRIT SET-B question paper for Grade X for the Pre-Board Exams with Rajneesh sir.",
+        "",
+        ""
+      ],
+      "bullets": [],
+      "icon": "mdi:file-document-edit"
+    },
+    {
+      "type": "section",
+      "cells": [
+        "",
+        "OTHER WORK:",
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "data",
+      "cells": [
+        "1",
+        "Prepared the Biometric attendance record of Teaching, Non-Teaching, Admin, Transport, Guard and 4th grade employee given by Principal Sir.",
+        "",
+        ""
+      ],
+      "bullets": [],
+      "icon": "mdi:fingerprint"
+    },
+    {
+      "type": "data",
+      "cells": [
+        "2",
+        "Dispersal Duty",
+        "",
+        ""
+      ],
+      "bullets": [],
+      "icon": "mdi:exit-run"
+    },
+    {
+      "type": "data",
+      "cells": [
+        "3",
+        "Bus & Scanning Duty (R-53)",
+        "",
+        "02:30pm to 04:30pm"
+      ],
+      "bullets": [],
+      "icon": "mdi:bus"
+    },
+    {
+      "type": "data",
+      "cells": [
+        "4",
+        "Collected homework feedback from the first-floor classes.",
+        "",
+        ""
+      ],
+      "bullets": [],
+      "icon": "mdi:message-text"
+    },
+    {
+      "type": "data",
+      "cells": [
+        "5",
+        "Collected notebooks from the following classes:",
+        "",
+        ""
+      ],
+      "bullets": [
+        "5 ZETA [ICT]",
+        "6 DELTA [SST]",
+        "6 IOTA [SST]",
+        "6 OMEGA [SST]",
+        "6 SIGMA [SCIENCE]",
+        "6 ZETA [SCIENCE]"
+      ],
+      "icon": "mdi:notebook-check-outline"
+    }
+  ]
+}
