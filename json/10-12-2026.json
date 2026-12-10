@@ -1,0 +1,109 @@
+{
+  "date": "10-12-2026",
+  "day": "THURSDAY",
+  "title": "DESCRIPTION",
+  "source": "*EXAMINATION WORKS:*\n\n* Arranged and checked the necessary stationery items, including pens, thumb impression ink pads, Fevi Stick and cutters, in all 25 clear bags for the CTET examination.\n* Verified the attendance sheets, desk stickers and other necessary documents for the CTET examination.\n\n*OTHER WORK:*\n\n* Prepared the Biometric attendance record of Teaching, Non-Teaching, Admin, Transport, Guard and 4th grade employee given by Principal Sir.\n* Dispersal Duty \n* Bus Scanning Duty (R-75 & 41) \n* Collected homework feedback from the first-floor classes.\n* Collected notebooks from the following classes:\n* 5 DELTA [SST] \n* 5 IOTA [MATHS] \n* 5 OMICRON [MATHS]\n* 5 SIGMA [ELA]\n* 5 ZETA [SANSKRIT]",
+  "rows": [
+    {
+      "type": "section",
+      "cells": [
+        "",
+        "EXAMINATION WORKS:",
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "data",
+      "cells": [
+        "1",
+        "Arranged and checked the necessary stationery items, including pens, thumb impression ink pads, Fevi Stick and cutters, in all 25 clear bags for the CTET examination.",
+        "",
+        ""
+      ],
+      "bullets": [],
+      "icon": "mdi:file-document-edit"
+    },
+    {
+      "type": "data",
+      "cells": [
+        "2",
+        "Verified the attendance sheets, desk stickers and other necessary documents for the CTET examination.",
+        "",
+        ""
+      ],
+      "bullets": [],
+      "icon": "mdi:calendar-check"
+    },
+    {
+      "type": "section",
+      "cells": [
+        "",
+        "OTHER WORK:",
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "data",
+      "cells": [
+        "1",
+        "Prepared the Biometric attendance record of Teaching, Non-Teaching, Admin, Transport, Guard and 4th grade employee given by Principal Sir.",
+        "",
+        ""
+      ],
+      "bullets": [],
+      "icon": "mdi:fingerprint"
+    },
+    {
+      "type": "data",
+      "cells": [
+        "2",
+        "Dispersal Duty",
+        "",
+        ""
+      ],
+      "bullets": [],
+      "icon": "mdi:exit-run"
+    },
+    {
+      "type": "data",
+      "cells": [
+        "3",
+        "Bus Scanning Duty (R-75 & 41)",
+        "",
+        ""
+      ],
+      "bullets": [],
+      "icon": "mdi:qrcode-scan"
+    },
+    {
+      "type": "data",
+      "cells": [
+        "4",
+        "Collected homework feedback from the first-floor classes.",
+        "",
+        ""
+      ],
+      "bullets": [],
+      "icon": "mdi:message-text"
+    },
+    {
+      "type": "data",
+      "cells": [
+        "5",
+        "Collected notebooks from the following classes:",
+        "",
+        ""
+      ],
+      "bullets": [
+        "5 DELTA [SST]",
+        "5 IOTA [MATHS]",
+        "5 OMICRON [MATHS]",
+        "5 SIGMA [ELA]",
+        "5 ZETA [SANSKRIT]"
+      ],
+      "icon": "mdi:notebook-check-outline"
+    }
+  ]
+}
