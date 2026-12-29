@@ -1,0 +1,103 @@
+{
+  "date": "29-12-2026",
+  "day": "TUESDAY",
+  "title": "DESCRIPTION",
+  "source": "*EXAMINATION WORKS:*\n* Imported the records of 6 students into the UDISE portal (IDs: 6748, 6915, 7088, 5181, 6822, 6595).\n* Printed & stapled SCIENCE question paper for grade X & CHEMISTRY and ACCOUNTANCY question paper for grade XII for the Pre-Board Re-test Exams. \n* Prepared a list of 73 students from Grade IV whose Aadhaar numbers were missing.\n* Obtained signatures from parents and students of Grades X and XII on the LOC.\n* Shared the student IDs of Grades I to VIII with Vishal Sir for those who had not yet submitted their Aadhaar details.\n* Given the Grade X Marksheet certificate to the student.\n\n*OTHER WORK:*\n\n* Prepared the Biometric attendance record of Teaching, Non-Teaching, Admin, Transport, Guard and 4th grade employee given by Principal Sir.",
+  "rows": [
+    {
+      "type": "section",
+      "cells": [
+        "",
+        "EXAMINATION WORKS:",
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "data",
+      "cells": [
+        "1",
+        "Imported the records of 6 students into the UDISE portal (IDs: 6748, 6915, 7088, 5181, 6822, 6595).",
+        "",
+        ""
+      ],
+      "bullets": [],
+      "icon": "mdi:account-school"
+    },
+    {
+      "type": "data",
+      "cells": [
+        "2",
+        "Printed & stapled SCIENCE question paper for grade X & CHEMISTRY and ACCOUNTANCY question paper for grade XII for the Pre-Board Re-test Exams.",
+        "",
+        ""
+      ],
+      "bullets": [],
+      "icon": "mdi:stapler"
+    },
+    {
+      "type": "data",
+      "cells": [
+        "3",
+        "Prepared a list of 73 students from Grade IV whose Aadhaar numbers were missing.",
+        "",
+        ""
+      ],
+      "bullets": [],
+      "icon": "mdi:account-school"
+    },
+    {
+      "type": "data",
+      "cells": [
+        "4",
+        "Obtained signatures from parents and students of Grades X and XII on the LOC.",
+        "",
+        ""
+      ],
+      "bullets": [],
+      "icon": "mdi:account-school"
+    },
+    {
+      "type": "data",
+      "cells": [
+        "5",
+        "Shared the student IDs of Grades I to VIII with Vishal Sir for those who had not yet submitted their Aadhaar details.",
+        "",
+        ""
+      ],
+      "bullets": [],
+      "icon": "mdi:account-school"
+    },
+    {
+      "type": "data",
+      "cells": [
+        "6",
+        "Given the Grade X Marksheet certificate to the student.",
+        "",
+        ""
+      ],
+      "bullets": [],
+      "icon": "mdi:file-chart"
+    },
+    {
+      "type": "section",
+      "cells": [
+        "",
+        "OTHER WORK:",
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "data",
+      "cells": [
+        "1",
+        "Prepared the Biometric attendance record of Teaching, Non-Teaching, Admin, Transport, Guard and 4th grade employee given by Principal Sir.",
+        "",
+        ""
+      ],
+      "bullets": [],
+      "icon": "mdi:fingerprint"
+    }
+  ]
+}
